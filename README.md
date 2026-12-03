@@ -3,8 +3,6 @@
 Jalankan: pip install -r flask opencv-python
 Lalu jalankan programpython app.py -> buka (web local dari dijalankan.)
 
-Seluruh program Python (tanpa JavaScript). Halaman panel di-refresh server tiap 1 detik.
-
 | File                        | Peran                                                   | Algoritma KA                    |
 | --------------------------- | ------------------------------------------------------- | ------------------------------- |
 | core/frame.py               | Frame State_Jalur (slot & filler)                       | Representasi pengetahuan: Frame |
